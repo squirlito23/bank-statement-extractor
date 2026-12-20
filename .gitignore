@@ -1,0 +1,24 @@
+# Local virtual environment & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Generated exports & personal financial data (NEVER commit!)
+output/
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.zip
+extracted.json
+regrouped_*.json
+custom_categories.json
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

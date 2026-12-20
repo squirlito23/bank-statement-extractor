@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "description": "Offline End-of-Year (Dec 31 closing) FX rates expressed as CAD per 1 unit of currency (ECB / Bank of Canada year-end reference rates). Cross-rates between any two currencies (e.g. EUR->CAD, CAD->EUR, EUR->USD, CAD->USD) are derived exact and arbitrage-free as rate_to_cad[FROM] / rate_to_cad[BASE]. For 2026 YTD, update 2026 once Dec 31 closes.",
+    "supported_currencies": ["CAD", "EUR", "USD", "GBP"]
+  },
+  "eoy_to_cad": {
+    "2010": { "CAD": 1.0000, "EUR": 1.3322, "USD": 0.9946, "GBP": 1.5513 },
+    "2011": { "CAD": 1.0000, "EUR": 1.3239, "USD": 1.0170, "GBP": 1.5800 },
+    "2012": { "CAD": 1.0000, "EUR": 1.3137, "USD": 0.9949, "GBP": 1.6178 },
+    "2013": { "CAD": 1.0000, "EUR": 1.4671, "USD": 1.0636, "GBP": 1.7627 },
+    "2014": { "CAD": 1.0000, "EUR": 1.4063, "USD": 1.1601, "GBP": 1.8079 },
+    "2015": { "CAD": 1.0000, "EUR": 1.5116, "USD": 1.3840, "GBP": 2.0407 },
+    "2016": { "CAD": 1.0000, "EUR": 1.4188, "USD": 1.3427, "GBP": 1.6564 },
+    "2017": { "CAD": 1.0000, "EUR": 1.5039, "USD": 1.2545, "GBP": 1.6963 },
+    "2018": { "CAD": 1.0000, "EUR": 1.5605, "USD": 1.3642, "GBP": 1.7378 },
+    "2019": { "CAD": 1.0000, "EUR": 1.4598, "USD": 1.2988, "GBP": 1.7174 },
+    "2020": { "CAD": 1.0000, "EUR": 1.5633, "USD": 1.2732, "GBP": 1.7381 },
+    "2021": { "CAD": 1.0000, "EUR": 1.4393, "USD": 1.2678, "GBP": 1.7132 },
+    "2022": { "CAD": 1.0000, "EUR": 1.4440, "USD": 1.3544, "GBP": 1.6322 },
+    "2023": { "CAD": 1.0000, "EUR": 1.4642, "USD": 1.3226, "GBP": 1.6837 },
+    "2024": { "CAD": 1.0000, "EUR": 1.4948, "USD": 1.4389, "GBP": 1.8029 },
+    "2025": { "CAD": 1.0000, "EUR": 1.6088, "USD": 1.3978, "GBP": 1.7712 },
+    "2026": { "CAD": 1.0000, "EUR": 1.6088, "USD": 1.3978, "GBP": 1.7712 }
+  }
+}
