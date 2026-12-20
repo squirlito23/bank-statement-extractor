@@ -29,6 +29,7 @@ import pymupdf
 from parsers.scotia import detect_scotia_kind, parse_scotia_card, parse_scotia_checking
 from parsers.sg import detect_sg_kind, parse_sg_digital, parse_sg_scanned_pdf
 from parsers.ce import detect_ce_kind, parse_ce_digital
+from parsers.bourso import detect_bourso_kind, parse_bourso_digital
 from parsers.wealthsimple import detect_ws_csv, parse_ws_csv
 from categorizer import categorize
 from exporters.excel_exporter import export_bank_workbook
@@ -184,6 +185,23 @@ def main():
                 seen_stmt_keys.add(skey)
                 by_bank_txs[("Scotia", "CAD")].extend(txs)
                 by_bank_metas[("Scotia", "CAD")].append(meta)
+                continue
+
+            bourso_kind = detect_bourso_kind(doc)
+            if bourso_kind == "bourso_skip":
+                doc.close()
+                skipped_files.append((rel_label, "Non-statement (annual fee recap / tax form)"))
+                continue
+            elif bourso_kind == "bourso_digital":
+                doc.close()
+                txs, meta = parse_bourso_digital(pdf_path, rel_label)
+                skey = (meta["bank"], meta["currency"], meta["account_name"], meta["period_start"], meta["period_end"])
+                if skey in seen_stmt_keys:
+                    dup_count += 1
+                    continue
+                seen_stmt_keys.add(skey)
+                by_bank_txs[(meta["bank"], meta["currency"])].extend(txs)
+                by_bank_metas[(meta["bank"], meta["currency"])].append(meta)
                 continue
 
             ce_kind = detect_ce_kind(doc)

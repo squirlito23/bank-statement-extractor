@@ -13,6 +13,7 @@ Zero cloud APIs, zero network calls at runtime: your statements never leave your
 | **Banque Scotia (CAD)** | Digital PDFs | Checking & Credit Card statements (multi-cardholder, duplex page shifts, foreign currency lines) |
 | **Société Générale (EUR)** | Digital PDFs + Scanned PDFs (offline RapidOCR) | Checking (`Compte de Particulier`), Savings (`LDD`), embedded card detection (`CARTE X####`), automatic skipping of `Récapitulatif Annuel` & `N°2561` tax forms |
 | **Caisse d'Épargne (EUR)** | Digital PDFs (all 3 layout generations, 2017–2026+) | Multi-account PDFs (`Compte de Dépôt`, `Livret A`, `Livret Jeune`, `LDDS`, `PEL`), automatic skipping of `Relevé de frais`, `FGDR` notices & `Courrier` pre-notices |
+| **BoursoBank / Boursorama (EUR)** | Digital PDFs | Checking (`Compte Courant`) & Savings (`Livret A`, `LDDS`, `CSL`), embedded card detection (`CB*####`), automatic deduplication & fee/tax recap skipping |
 | **Wealthsimple (CAD & USD)** | Monthly statement transaction `.csv` files | Checking (`WK*`), Savings (`WK*`), and Investing (`HQ*` — FHSA/CELIAPP, TFSA, RRSP, CRI/LIRA, Non-Registered), including multi-currency CAD/USD cash ledgers and non-cash corporate events |
 
 ---
